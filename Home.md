@@ -2,5 +2,5 @@
 
 ## Method
 * CreateBuff(int size): create buffer,start,stop address in buffer
-* read(): receive input and cal for address
+* read(Object): receive input and cal for address
 * update(): update address, override value if exceed length
